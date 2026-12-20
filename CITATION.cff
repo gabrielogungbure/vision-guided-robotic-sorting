@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated MSc project and its verified publication."
+type: software
+title: "Vision-Guided Robotic Sorting System for Automated Food Quality Inspection"
+authors:
+  - family-names: Ogungbure
+    given-names: Gabriel
+version: 0.1.0
+date-released: 2026-12-20
+repository-code: "https://github.com/gabrielogungbure/vision-guided-robotic-sorting"
+abstract: "Research scaffold for a vision-guided collaborative robotic sorting system using machine vision and industrial automation."
